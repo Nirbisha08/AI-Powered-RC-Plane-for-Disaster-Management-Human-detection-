@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Biker', 'Bus', 'Car', 'Cart', 'Pedestrian', 'Skater']
+
+roboflow:
+  workspace: drone-fujxfcv
+  project: aerial-view
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/drone-fujxf/aerial-view/dataset/1
